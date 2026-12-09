@@ -1,0 +1,65 @@
+Copyright (c) 2026 SHAILAB-DESIGN. All rights reserved.
+
+# 版权所有 · 保留所有权利
+
+本仓库（`shusheng-ip-ops`）及其全部内容，包括但不限于 `SKILL.md` 规范文本、
+Prompt 模板、README 文档、"书生"角色形象（含正/侧/背三视图 PNG 资产、
+衍生形象、换装变体）以及 `docs/examples/` 下的全部示例图片，其著作权及其他
+相关知识产权均归 SHAILAB-DESIGN 所有。
+
+## 授权范围
+
+除另有书面授权外，**未授予任何明示或默示的使用许可**。具体而言：
+
+1. 未经 SHAILAB-DESIGN 事先书面同意，不得复制、转载、分发、公开传播本仓库
+   内容，或将其全部或部分用于任何商业或非商业用途。
+2. 不得修改、改编、翻译、二次创作本仓库内容，或基于其创作衍生作品。
+3. 不得将"书生"角色形象及相关视觉资产用于任何产品、宣传物料、模型训练
+   数据集，或作为商标、标识使用。
+4. 不得移除、遮盖或篡改本仓库中的任何版权声明、署名标识或权利管理信息。
+
+## 第三方使用
+
+本仓库以公开形式托管，仅为便于内部协作与授权范围内的查阅。**公开可见不等于
+授权使用**，亦不构成对上述任何权利的放弃。
+
+## 免责声明
+
+本仓库内容按"现状"提供，不附带任何明示或默示的担保，包括但不限于对适销性、
+特定用途适用性及不侵权的担保。因使用本仓库内容所产生的任何直接或间接损失，
+SHAILAB-DESIGN 不承担责任。
+
+## 授权咨询
+
+如需获取使用许可（含商业授权、联合品牌合作等），请联系 SHAILAB-DESIGN。
+
+---
+
+Copyright (c) 2026 SHAILAB-DESIGN. All rights reserved.
+
+All content in this repository (`shusheng-ip-ops`), including but not limited to
+the `SKILL.md` specification, prompt templates, README documentation, the
+"Shusheng" character design (front/side/back turnaround PNG assets, derivative
+characters, and seasonal costume variations), and all example images under
+`docs/examples/`, is the exclusive property of SHAILAB-DESIGN and is protected
+by copyright and other intellectual property laws.
+
+No license or permission, express or implied, is granted. Without prior written
+consent from SHAILAB-DESIGN, you may not copy, reproduce, distribute, publicly
+transmit, modify, adapt, translate, create derivative works from, or otherwise
+use any part of this repository, whether for commercial or non-commercial
+purposes. You may not use the "Shusheng" character or related visual assets in
+any product, marketing material, model training dataset, or as a trademark.
+
+This repository is hosted publicly solely to facilitate internal collaboration
+and authorized review. Public visibility does not grant usage rights and does
+not constitute a waiver of any rights.
+
+THE CONTENT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+SHAILAB-DESIGN BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM
+THE USE OF THE CONTENT.
+
+For licensing inquiries, including commercial licensing and co-branding, please
+contact SHAILAB-DESIGN.
