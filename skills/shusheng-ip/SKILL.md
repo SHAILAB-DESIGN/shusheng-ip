@@ -123,3 +123,4 @@ Official all-scenario 3D visual generation guideline for the **书生** IP, cent
 - Keep the hair ring and ribbon tails strictly identical sky-blue (`#78B7F0`) so the hair ring does not drift back to pale cyan.
 - In L2 prompts, explicitly state "keeping his original warm cream and sky-blue robe 100% unchanged in color" so the model layers accessories over the robe instead of recoloring the robe.
 - Always pair visual reference images with the text anchors; relying on text alone causes proportional and facial drift.
+- Never instruct the character to look closely inward/downward at a small prop held near his chest or nose; chibi eyes are large and close-set, so inward eye focus causes a cross-eyed look. Keep both pupils strictly parallel (looking forward or gazing in the same parallel direction).
