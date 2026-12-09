@@ -51,10 +51,19 @@
 
 ## 安装与使用
 
-### 方式一：通过 CLI 一键安装（上传至 GitHub 后）
+### 方式一：通过 CLI 一键安装
 
 ```bash
-npx skills add <your-org>/<your-repo> --skill shusheng-ip-ops
+npx skills add SHAILAB-DESIGN/shusheng-ip-ops --skill shusheng-ip-ops
+```
+
+### 克隆仓库
+
+仓库中的 6 张 PNG 资产通过 **Git LFS** 托管，克隆前请先安装 [Git LFS](https://git-lfs.com)，否则拿到的将是文本指针而非图片：
+
+```bash
+git lfs install          # 首次使用需执行一次
+git clone https://github.com/SHAILAB-DESIGN/shusheng-ip-ops.git
 ```
 
 ### 方式二：手动导入各 AI 平台
@@ -68,3 +77,13 @@ npx skills add <your-org>/<your-repo> --skill shusheng-ip-ops
 - `按 L2 出一个春节朱红暗纹交领袍、外披毛领斗篷、手提红灯笼的拜年造型`
 - `按 L3 出一个书生穿白色科研实验服拿烧杯的透明底造型`
 - `帮我出张书生在现代书房看全息笔记本的竖版小红书封面图，3:4 比例`
+
+## 许可与版权
+
+**Copyright (c) 2026 SHAILAB-DESIGN. All rights reserved.**
+
+本仓库内容（含规范文本、Prompt 模板、"书生"角色形象及全部示例图片）著作权归
+SHAILAB-DESIGN 所有，**未授予任何明示或默示的使用许可**。公开可见不等于授权使用，
+不得复制、分发、修改、二次创作或用于模型训练；商业授权请另行联系。
+
+完整条款见 [LICENSE](LICENSE)。
