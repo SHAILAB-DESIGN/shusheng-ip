@@ -1,8 +1,8 @@
 ---
-name: shusheng-ip
-description: Official all-scenario 3D brand visual generation skill for the 书生 IP across AI scientific research comms, product UI/UX, brand merchandising, marketing operations, and open-source developer community materials, using the bundled transparent PNG three-view turnaround sheets (assets/shusheng-front.png, assets/shusheng-side.png, assets/shusheng-back.png) or @shusheng_ip. Use whenever anyone asks to draw, generate, or design any 书生 IP visual, cut-out asset, research/paper figure, UI empty state, onboarding illustration, sticker, merch, poster, holiday greeting, or L1/L2/L3 costume variation across any AI workflow.
+name: shusheng-image-spec
+description: Official image-generation spec skill for the 书生 character. Use whenever anyone asks to draw, generate, or design any 书生 visual following the official brand spec — transparent cut-outs, stickers, UI empty states, onboarding illustrations, research/paper figures, merch, posters, holiday greetings, or L1/L2/L3 costume variants. Locks proportions, face, hair, matte finish and the single forehead lock to the bundled transparent three-view references (assets/shusheng-front.png, assets/shusheng-side.png, assets/shusheng-back.png); also supports @shusheng_ip in Gemini.
 ---
-# shusheng-ip
+# 书生 IP 生图规范 Skill (shusheng-image-spec)
 
 Official all-scenario 3D visual generation guideline for the **书生** IP, centered on **modern AI and scientific research exploration** while preserving warm Eastern scholarly elegance. Built for scientific research communication, product UI/UX, brand design and merchandise, marketing operations, and open-source developer community workflows. This skill is platform-agnostic: it bundles the transparent PNG three-view turnaround sheets directly in `assets/` for use in any AI agent or image pipeline, and also supports automatic reference loading via `@shusheng_ip` when running in Gemini.
 

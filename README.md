@@ -1,4 +1,4 @@
-# 书生 IP 全场景品牌视觉 Skill (`shusheng-ip`)
+# 书生 IP 生图规范 Skill (`shusheng-image-spec`)
 
 面向**AI 与科研学术传播、产品 UI/UX、品牌周边设计、市场运营与开源社区**的全场景 AI 生图规范 Skill。仓库内置**书生 IP 透明底 PNG 正/侧/背三视图（已统一天蓝色发圈与发带）**、**以现代科研探索为核心的品牌美学支柱**、**多渠道构图预设**与 **L1 / L2 / L3 换装分级规范**，可直接导入各类支持 Agent Skills 的 AI 工具（Gemini、Claude Code、Cursor、Codex 等）或配合任意生图工作流使用。
 
@@ -15,7 +15,7 @@
 │       ├── pose-side-tablet.png               # 3/4 侧面动态示例：夹持极简科研平板探索
 │       └── pose-seated-laptop.png             # 微俯视坐姿示例：盘腿专注使用极简科研笔记本
 └── skills/
-    └── shusheng-ip/
+    └── shusheng-image-spec/
         ├── SKILL.md                           # 全场景品牌规范与通用 Prompt 模板
         └── assets/
             ├── shusheng-front.png             # 透明底正视图
@@ -27,7 +27,7 @@
 
 | 正视图 | 侧视图 | 背视图 |
 | :---: | :---: | :---: |
-| ![书生正视图](skills/shusheng-ip/assets/shusheng-front.png) | ![书生侧视图](skills/shusheng-ip/assets/shusheng-side.png) | ![书生背视图](skills/shusheng-ip/assets/shusheng-back.png) |
+| ![书生正视图](skills/shusheng-image-spec/assets/shusheng-front.png) | ![书生侧视图](skills/shusheng-image-spec/assets/shusheng-side.png) | ![书生背视图](skills/shusheng-image-spec/assets/shusheng-back.png) |
 
 ## 品牌特性与视觉红线
 
@@ -59,13 +59,13 @@
 ### 方式一：通过 CLI 一键安装（上传至 GitHub 后）
 
 ```bash
-npx skills add <your-org>/<your-repo> --skill shusheng-ip
+npx skills add <your-org>/<your-repo> --skill shusheng-image-spec
 ```
 
 ### 方式二：手动导入各 AI 平台
 
-- **Gemini / Claude / Cursor / Codex**：将仓库中的 `skills/shusheng-ip/` 文件夹直接导入对应平台的 Skills 目录即可。
-- **其他生图工具（ComfyUI / Midjourney / 通用对话模型）**：直接上传 `skills/shusheng-ip/assets/` 下的三张透明底 PNG 视图作为角色参考图，并套用 `skills/shusheng-ip/SKILL.md` 中的英文锁定 Prompt 模板。
+- **Gemini / Claude / Cursor / Codex**：将仓库中的 `skills/shusheng-image-spec/` 文件夹直接导入对应平台的 Skills 目录即可。
+- **其他生图工具（ComfyUI / Midjourney / 通用对话模型）**：直接上传 `skills/shusheng-image-spec/assets/` 下的三张透明底 PNG 视图作为角色参考图，并套用 `skills/shusheng-image-spec/SKILL.md` 中的英文锁定 Prompt 模板。
 
 ### 跨团队指令示例
 
